@@ -1,4 +1,4 @@
-# Simple Notion AI Notes
+
 
 A small Python GUI MVP for creating, editing, saving, organizing, and querying notes with DigitalOcean's OpenAI-compatible LLM API.
 
